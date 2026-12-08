@@ -180,6 +180,160 @@
 
                         </div>
 
+
+<!-- Study Time Distribution Chart -->
+
+<section class="study-chart-panel"
+         aria-labelledby="chart-title">
+
+    <h2 id="chart-title">Study Time Distribution</h2>
+
+    <p class="chart-description">
+        Example of a 120-minute study schedule.
+    </p>
+
+    <figure class="study-chart">
+
+        <svg viewBox="0 0 340 225"
+             role="img"
+             aria-labelledby="graph-title graph-description">
+
+            <title id="graph-title">
+                Study Time Distribution Bar Chart
+            </title>
+
+            <desc id="graph-description">
+                A bar chart showing 100 minutes of study
+                time and 20 minutes of break time,
+                for a total of 120 minutes.
+            </desc>
+
+            <!-- Horizontal Grid Lines -->
+
+            <g class="chart-grid">
+                <line x1="49" y1="34" x2="323" y2="34"/>
+                <line x1="49" y1="69" x2="323" y2="69"/>
+                <line x1="49" y1="104" x2="323" y2="104"/>
+                <line x1="49" y1="139" x2="323" y2="139"/>
+                <line x1="49" y1="174" x2="323" y2="174"/>
+            </g>
+
+            <!-- X and Y Axes -->
+
+            <path d="M49 25 V174 H323"
+                  stroke="#222222"
+                  stroke-width="1.5"
+                  fill="none"/>
+
+            <!-- Y-Axis Values -->
+
+            <g class="chart-labels" text-anchor="end">
+                <text x="40" y="38">100</text>
+                <text x="40" y="73">75</text>
+                <text x="40" y="108">50</text>
+                <text x="40" y="143">25</text>
+                <text x="40" y="178">0</text>
+            </g>
+
+            <!-- Y-Axis Title -->
+
+            <text class="chart-labels"
+                  transform="translate(13 105) rotate(-90)"
+                  text-anchor="middle">
+                Time (minutes)
+            </text>
+
+            <!-- Study Time Bar -->
+
+            <rect class="chart-study-bar"
+                  x="87" y="34"
+                  width="75" height="140"
+                  rx="5"/>
+
+            <!-- Break Time Bar -->
+
+            <rect class="chart-break-bar"
+                  x="213" y="146"
+                  width="75" height="28"
+                  rx="5"/>
+
+            <!-- Bar Values -->
+
+            <g class="chart-values" text-anchor="middle">
+                <text x="124.5" y="26">100 min</text>
+                <text x="250.5" y="138">20 min</text>
+            </g>
+
+            <!-- X-Axis Labels -->
+
+            <g class="chart-labels" text-anchor="middle">
+                <text x="124.5" y="192">Study Time</text>
+                <text x="250.5" y="192">Break Time</text>
+                <text x="186" y="216">Activity</text>
+            </g>
+
+        </svg>
+
+        <!-- Chart Source -->
+
+        <figcaption class="chart-source">
+            <strong>Source:</strong> Author-created sample
+            schedule based on four 25-minute study sessions
+            and four 5-minute breaks.
+            This is an illustrative example, not survey data.
+        </figcaption>
+
+    </figure>
+
+    <!-- Text Equivalent -->
+
+    <p class="chart-summary">
+        Out of 120 minutes, 100 minutes (83.33%) are
+        allocated to studying and 20 minutes (16.67%)
+        are allocated to breaks.
+    </p>
+
+    <!-- Table Equivalent -->
+
+    <table class="comparison-table chart-table">
+
+        <caption>Study Time Distribution Data</caption>
+
+        <thead>
+            <tr>
+                <th scope="col">Activity</th>
+                <th scope="col">Minutes</th>
+                <th scope="col">Percentage</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <th scope="row">Study Time</th>
+                <td>100</td>
+                <td>83.33%</td>
+            </tr>
+
+            <tr>
+                <th scope="row">Break Time</th>
+                <td>20</td>
+                <td>16.67%</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <th scope="row">Total</th>
+                <td>120</td>
+                <td>100%</td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+</section>
+
+
                         <p id="study-focus">
                             Study Time: 100 minutes
                         </p>
